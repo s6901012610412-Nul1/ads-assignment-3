@@ -62,7 +62,7 @@ class DynamicArray:
         for k in range(self._n):
             B[k] = self._A[k]
         self._A = B
-        self._capacity = 
+        self._capacity = c
 
     # --- Commit 4 (Problem 2: insert & pop with shrinking) ---
 
