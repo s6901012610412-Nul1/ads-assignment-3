@@ -12,7 +12,7 @@
 
 <!-- Do NOT rename the keys on the left of '='; replace TODO with exact integers -->
 - `geo_total_copies` = 127
-- `arith_total_copies` = 870
+- `arith_total_copies` = 780
 - `insertion_best_comps` = 59
 - `insertion_worst_shifts` = 1,770
 - `insert_k_shifts` = 42
