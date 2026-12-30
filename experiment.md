@@ -32,4 +32,4 @@ Using your personalized `n_geo`, `c`, `m`, `n_sort`, and `k_shift` printed by `p
 - `predict_geo_copies_2n` = 255
 - `predict_arith_copies_2n` = 3,250
 - `predict_insertion_worst_shifts_2n` = 7,140
-- `predict_insert_k_shifts_2n` = 102
+- `predict_insert_k_shifts_2n` = 10
